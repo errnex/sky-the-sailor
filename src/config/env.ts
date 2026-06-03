@@ -1,0 +1,27 @@
+export const env = {
+  alchemyApiKey: process.env.NEXT_PUBLIC_ALCHEMY_API_KEY || "",
+  alchemyBaseUrl: process.env.NEXT_PUBLIC_ALCHEMY_BASE_URL || "https://eth-mainnet.g.alchemy.com",
+  etherscanApiKey: process.env.NEXT_PUBLIC_ETHERSCAN_API_KEY || "",
+  etherscanBaseUrl: process.env.NEXT_PUBLIC_ETHERSCAN_BASE_URL || "https://api.etherscan.io/v2/api",
+  walletConnectProjectId: process.env.NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID || "",
+  pharosTxsUrl: process.env.NEXT_PUBLIC_PHAROS_TXS_URL || "https://www.pharosscan.xyz/txs",
+  pharosExplorerApiUrl:
+  process.env.NEXT_PUBLIC_PHAROS_EXPLORER_API_URL || "https://api.socialscan.io/pharos-mainnet",
+  geminiApiKey: process.env.GEMINI_API_KEY || "",
+  geminiModel: process.env.GEMINI_MODEL || "gemini-2.0-flash",
+  discordApiKey: process.env.DISCORD_API_KEY || "",
+  discordApiBaseUrl: process.env.DISCORD_API_BASE_URL || "https://discord.com/api",
+  discordApiPath: process.env.DISCORD_API_PATH || "/contribution/discord",
+  discordAuthScheme: process.env.DISCORD_API_AUTH_SCHEME || "Bearer",
+  discordGuildId: process.env.DISCORD_GUILD_ID || "",
+  discordChannelIds: process.env.DISCORD_CHANNEL_IDS || "",
+  xApiKey: process.env.X_API_KEY || "",
+  xApiBaseUrl: process.env.X_API_BASE_URL || "https://api.x.com/2",
+  xApiSecret: process.env.X_API_SECRET || "",
+  xAccessToken: process.env.X_ACCESS_TOKEN || "",
+  xAccessSecret: process.env.X_ACCESS_SECRET || "",
+  xAuthScheme: process.env.X_API_AUTH_SCHEME || "Bearer",
+  openseaApiKey: process.env.OPENSEA_API_KEY || "",
+  openseaBaseUrl: process.env.OPENSEA_BASE_URL || "https://api.opensea.io/api/v2",
+};
+
